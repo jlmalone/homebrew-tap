@@ -54,7 +54,8 @@ each package pin and record the exact revisions used to build that artifact.
 Installed and running identities require independent host observations.
 
 `previousPackage` records the earlier package pin, including its tap commit,
-artifact URL, and expected digest. Before rollback, verify the archive bytes
+artifact URL, release asset size in bytes, and expected digest. The recorded
+sizes come from GitHub release asset metadata. Before rollback, verify the archive bytes
 and confirm that the earlier release can read the host's current configuration
 and persistent data. `previousCompatible: null` means rollback compatibility
 has not been established.

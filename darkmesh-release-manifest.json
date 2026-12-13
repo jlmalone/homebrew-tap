@@ -13,6 +13,7 @@
         "version": "0.1.64",
         "tapCommit": "790c5c01160d38b5e43116b2be8a9d08eb78a937",
         "artifactUrl": "https://github.com/jlmalone/homebrew-tap/releases/download/darkmesh-v0.1.64/darkmesh-0.1.64.tar.gz",
+        "artifactBytes": 115580,
         "artifactSha256": "cfc26678bfee1fc4041f9c3909e1e574010a48473d30e58c3db134ed709787ff"
       }
     },
@@ -29,6 +30,7 @@
         "version": "2.0.14.127",
         "tapCommit": "fcefc30f79c1ff3251dcb38111b4a2884fa377af",
         "artifactUrl": "https://github.com/jlmalone/homebrew-tap/releases/download/choam-v2.0.14.127/choam-2.0.14.127.zip",
+        "artifactBytes": 37781506,
         "artifactSha256": "b8352ef3f707c44c841f2fec2a15a47a28d42fe5aeae70e3121e9d6cd39724e7"
       }
     },
@@ -44,6 +46,7 @@
         "version": "1.2.15",
         "tapCommit": "b095a7b06b2cd57132b91ccd413d474680152897",
         "artifactUrl": "https://github.com/jlmalone/server_monitor/releases/download/v1.2.15/ServerMonitor-1.2.15.dmg",
+        "artifactBytes": 2700216,
         "artifactSha256": "6580b5e72e254d63ff43ad5d5a9f105440c1ed36eccdb6c28b549ce25bc7f335"
       }
     }
