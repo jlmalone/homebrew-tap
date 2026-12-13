@@ -64,3 +64,15 @@ and persistent data. `previousCompatible: null` means rollback compatibility
 has not been established.
 Where an earlier package declares `statusSchemasPublished`, the list comes
 from the healthcheck script inside the digest-verified archive.
+
+`catalogFormats: []` for CHOAM means the recorded version lacks the newer
+offline catalog exchange formats. The current pin's declaration comes from
+its source commit. The earlier pin's declaration and embedded Sietch JAR
+digest come from the verified ZIP. The JAR digest identifies those bytes.
+Its source commit remains unknown. Future CHOAM archives can declare the
+exact `SIETCH_RELEASE_REVISION` recorded by their build.
+
+The Server Monitor supervisor configuration and accepted status schema
+declarations come from the packaged source commit and the earlier release
+tag. `sourceTagCommit` identifies the tag evidence. It does not identify
+the running software reported by a host.
