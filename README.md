@@ -47,7 +47,10 @@ on each host when diagnosing version or capability differences.
 
 The [Darkmesh release manifest](darkmesh-release-manifest.json) records the
 packaged versions, source revisions, configured artifact digests, and known
-status schemas. A null field means the manifest supplies no assertion. This
+status schemas. The `legacy-split` posture format denotes separate desired
+and enforced profile files and a separate host policy flag. The packaged
+Darkmesh source commit and preceding pinned archive both use this format.
+A null field means the manifest supplies no assertion. This
 includes the Sietch revision embedded in the recorded CHOAM release and the
 eligibility of previous artifacts for rollback. Update the manifest alongside
 each package pin and record the exact revisions used to build that artifact.

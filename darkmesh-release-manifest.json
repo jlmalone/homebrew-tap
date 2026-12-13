@@ -7,6 +7,7 @@
       "sourceCommit": "b4c957777aef4af4c054dc00ec8a3bc66106d967",
       "artifactSha256": "151501db2b2af5d86a4afdd6d2446718b51cf4d056aeac8f8c9a8d1f135e9d5b",
       "statusSchemasPublished": [4],
+      "postureStateFormat": "legacy-split",
       "catalogFormats": null,
       "previousCompatible": null,
       "previousPackage": {
@@ -15,7 +16,8 @@
         "artifactUrl": "https://github.com/jlmalone/homebrew-tap/releases/download/darkmesh-v0.1.64/darkmesh-0.1.64.tar.gz",
         "artifactBytes": 115580,
         "artifactSha256": "cfc26678bfee1fc4041f9c3909e1e574010a48473d30e58c3db134ed709787ff",
-        "statusSchemasPublished": [4]
+        "statusSchemasPublished": [4],
+        "postureStateFormat": "legacy-split"
       }
     },
     "choam": {
