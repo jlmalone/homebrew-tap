@@ -44,3 +44,11 @@ distribution artifact and its SHA-256 digest. Sietch is a source dependency
 of CHOAM and has no separate formula in this tap. Use the formula or cask
 definition to identify the packaged artifact, and check the running component
 on each host when diagnosing version or capability differences.
+
+The [Darkmesh release manifest](darkmesh-release-manifest.json) records the
+packaged versions, source revisions, configured artifact digests, and known
+status schemas. A null field means the manifest supplies no assertion. This
+includes the Sietch revision embedded in the recorded CHOAM release and the
+eligibility of previous artifacts for rollback. Update the manifest alongside
+each package pin and record the exact revisions used to build that artifact.
+Installed and running identities require independent host observations.

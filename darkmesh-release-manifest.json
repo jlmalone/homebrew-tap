@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "components": {
+    "darkmesh": {
+      "package": "Formula/darkmesh.rb",
+      "version": "0.1.65",
+      "sourceCommit": "b4c957777aef4af4c054dc00ec8a3bc66106d967",
+      "artifactSha256": "151501db2b2af5d86a4afdd6d2446718b51cf4d056aeac8f8c9a8d1f135e9d5b",
+      "statusSchemasPublished": [4],
+      "catalogFormats": null,
+      "previousCompatible": null
+    },
+    "choam": {
+      "package": "Formula/choam.rb",
+      "version": "2.0.15.128",
+      "sourceCommit": "3d97417e1cb8b5edb2473c2e48b662f6bc543cbd",
+      "artifactSha256": "266c1da888ee8939afebfae58fb09de3fac232563f0e606f7885d9ba32176637",
+      "statusSchemasPublished": null,
+      "catalogFormats": null,
+      "embeddedSietchCommit": null,
+      "previousCompatible": null
+    },
+    "server-monitor": {
+      "package": "Casks/server-monitor.rb",
+      "version": "1.2.16",
+      "sourceCommit": "f90a4fa12f0eb569d8269cd8fd03dcf698319b3d",
+      "artifactSha256": "a71a9d8cc018896f4face302696c6950fe6f50f6a040852cc4fee69d199747d4",
+      "darkmeshStatusSchemasAccepted": [3, 4],
+      "catalogFormats": null,
+      "previousCompatible": null
+    }
+  }
+}
