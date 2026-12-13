@@ -8,7 +8,13 @@
       "artifactSha256": "151501db2b2af5d86a4afdd6d2446718b51cf4d056aeac8f8c9a8d1f135e9d5b",
       "statusSchemasPublished": [4],
       "catalogFormats": null,
-      "previousCompatible": null
+      "previousCompatible": null,
+      "previousPackage": {
+        "version": "0.1.64",
+        "tapCommit": "790c5c01160d38b5e43116b2be8a9d08eb78a937",
+        "artifactUrl": "https://github.com/jlmalone/homebrew-tap/releases/download/darkmesh-v0.1.64/darkmesh-0.1.64.tar.gz",
+        "artifactSha256": "cfc26678bfee1fc4041f9c3909e1e574010a48473d30e58c3db134ed709787ff"
+      }
     },
     "choam": {
       "package": "Formula/choam.rb",
@@ -18,7 +24,13 @@
       "statusSchemasPublished": null,
       "catalogFormats": null,
       "embeddedSietchCommit": null,
-      "previousCompatible": null
+      "previousCompatible": null,
+      "previousPackage": {
+        "version": "2.0.14.127",
+        "tapCommit": "fcefc30f79c1ff3251dcb38111b4a2884fa377af",
+        "artifactUrl": "https://github.com/jlmalone/homebrew-tap/releases/download/choam-v2.0.14.127/choam-2.0.14.127.zip",
+        "artifactSha256": "b8352ef3f707c44c841f2fec2a15a47a28d42fe5aeae70e3121e9d6cd39724e7"
+      }
     },
     "server-monitor": {
       "package": "Casks/server-monitor.rb",
@@ -27,7 +39,13 @@
       "artifactSha256": "a71a9d8cc018896f4face302696c6950fe6f50f6a040852cc4fee69d199747d4",
       "darkmeshStatusSchemasAccepted": [3, 4],
       "catalogFormats": null,
-      "previousCompatible": null
+      "previousCompatible": null,
+      "previousPackage": {
+        "version": "1.2.15",
+        "tapCommit": "b095a7b06b2cd57132b91ccd413d474680152897",
+        "artifactUrl": "https://github.com/jlmalone/server_monitor/releases/download/v1.2.15/ServerMonitor-1.2.15.dmg",
+        "artifactSha256": "6580b5e72e254d63ff43ad5d5a9f105440c1ed36eccdb6c28b549ce25bc7f335"
+      }
     }
   }
 }
