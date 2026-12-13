@@ -59,3 +59,5 @@ sizes come from GitHub release asset metadata. Before rollback, verify the archi
 and confirm that the earlier release can read the host's current configuration
 and persistent data. `previousCompatible: null` means rollback compatibility
 has not been established.
+Where an earlier package declares `statusSchemasPublished`, the list comes
+from the healthcheck script inside the digest-verified archive.
