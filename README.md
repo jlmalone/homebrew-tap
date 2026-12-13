@@ -46,8 +46,9 @@ definition to identify the packaged artifact, and check the running component
 on each host when diagnosing version or capability differences.
 
 The [Darkmesh release manifest](darkmesh-release-manifest.json) records the
-packaged versions, source revisions, configured artifact digests, and known
-status schemas. The `legacy-split` posture format denotes separate desired
+packaged versions, source revisions, artifact URLs, sizes and digests, and
+known status schemas. The current package URLs and digests match the tap
+definitions and GitHub release asset metadata. The `legacy-split` posture format denotes separate desired
 and enforced profile files and a separate host policy flag. The packaged
 Darkmesh source commit and preceding pinned archive both use this format.
 A null field means the manifest supplies no assertion. This
